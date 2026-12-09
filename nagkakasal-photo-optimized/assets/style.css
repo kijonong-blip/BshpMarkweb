@@ -1,0 +1,151 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
+:root{--ink:#282923;--muted:#6d6d64;--cream:#faf8f3;--paper:#fffefa;--gold:#b69a69;--line:#e9e3d8;--sage:#7c8875}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:'DM Sans',sans-serif;line-height:1.7}a{color:inherit;text-decoration:none}img{display:block;max-width:100%;object-fit:cover}.wrap{width:min(1160px,calc(100% - 44px));margin:auto}
+.topline{border-bottom:1px solid var(--line);font-size:12px;color:var(--muted);letter-spacing:.08em}.topline .wrap{display:flex;justify-content:space-between;padding:10px 0}
+header{background:rgba(250,248,243,.94);position:sticky;top:0;z-index:10;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}.nav{height:82px;display:flex;align-items:center;justify-content:space-between}.brand{font-family:'Playfair Display',serif;font-size:25px;letter-spacing:.08em}.brand span{display:block;font:10px 'DM Sans',sans-serif;letter-spacing:.27em;color:var(--gold);text-align:center;margin-top:-3px}.links{display:flex;gap:30px;align-items:center;font-size:13px;color:#55564f}.links a{padding:10px 0}.links a:hover,.links a.active{color:var(--gold)}.menu{display:none;border:0;background:none;font-size:25px}
+.hero{min-height:620px;display:grid;align-items:center;background:linear-gradient(90deg,rgba(28,30,26,.64),rgba(28,30,26,.08)),url('homepage-wedding-ceremony.jpg') center/cover;color:white}.hero-copy{max-width:620px;padding:90px 0}.eyebrow{text-transform:uppercase;letter-spacing:.22em;font-size:11px;color:var(--gold);font-weight:700}.hero .eyebrow{color:#e8d7b8}.hero h1{font:clamp(44px,6vw,76px)/1.1 'Playfair Display',serif;font-weight:400;margin:20px 0}.hero p{max-width:510px;color:#f4f0e9;font-size:16px}.btn{display:inline-flex;align-items:center;gap:12px;padding:14px 23px;background:var(--gold);color:white;font-size:12px;letter-spacing:.1em;text-transform:uppercase;margin-top:20px;transition:.2s}.btn:hover{background:#967b4e;transform:translateY(-2px)}.btn.outline{background:transparent;border:1px solid var(--gold);color:var(--ink)}
+.section{padding:90px 0}.section-head{text-align:center;max-width:690px;margin:0 auto 45px}.section h2,.page-intro h1{font:clamp(34px,4vw,48px)/1.2 'Playfair Display',serif;font-weight:400;margin:12px 0 16px}.section-head p,.muted{color:var(--muted)}.intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}.photo-frame{position:relative;padding:0 28px 28px 0}.photo-frame:after{content:"";position:absolute;right:0;bottom:0;width:75%;height:75%;border:1px solid var(--gold);z-index:0}.photo-frame img{position:relative;z-index:1;width:100%;height:470px}.intro-copy p{color:var(--muted)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.card{background:var(--paper);border:1px solid var(--line);padding:30px}.card .num{font:30px 'Playfair Display';color:var(--gold)}.card h3{font:23px 'Playfair Display';font-weight:500;margin:10px 0}.card p{font-size:14px;color:var(--muted);margin-bottom:0}.soft{background:#f1eee7}.banner{padding:72px 0;background:#33382f;color:white;text-align:center}.banner h2{font:40px 'Playfair Display';font-weight:400;margin:0 0 12px}.banner p{color:#d6d5cb;margin:0}
+.page-hero{padding:85px 0;background:linear-gradient(90deg,rgba(35,38,32,.65),rgba(35,38,32,.22)),url('homepage-wedding-ceremony.jpg') center/cover;color:white}.page-hero h1{font:54px 'Playfair Display';font-weight:400;margin:8px 0}.page-intro{text-align:center;padding:65px 0 25px;max-width:760px;margin:auto}.service-list{display:grid;grid-template-columns:1fr 1fr;gap:22px}.service{background:var(--paper);padding:30px;border:1px solid var(--line)}.service h3{font:24px 'Playfair Display';font-weight:500;margin:0 0 10px}.service p,.service li{font-size:14px;color:var(--muted)}.service ul{padding-left:20px}.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.gallery img{height:260px;width:100%}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px}.contact-box{background:white;padding:35px;border:1px solid var(--line)}.contact-box h3{font:25px 'Playfair Display';margin-top:0}.contact-box p{color:var(--muted)}.contact-detail{padding:15px 0;border-bottom:1px solid var(--line)}footer{background:#252923;color:#eee;padding:48px 0 24px}.foot{display:flex;justify-content:space-between;gap:30px;align-items:start}.foot p{color:#bcbdb4;font-size:13px;max-width:420px}.foot-links{display:flex;gap:22px;font-size:13px;color:#d5d4cb}.copyright{border-top:1px solid #44483f;margin-top:32px;padding-top:18px;color:#a8aa9f;font-size:11px}
+@media(max-width:760px){.topline .wrap{justify-content:center}.topline .wrap span:last-child{display:none}.nav{height:70px}.menu{display:block}.links{display:none;position:absolute;top:70px;left:0;right:0;background:var(--cream);padding:18px 24px 25px;flex-direction:column;gap:5px;border-bottom:1px solid var(--line)}.links.open{display:flex}.hero{min-height:570px}.hero-copy{padding:70px 0}.intro-grid,.contact-grid{grid-template-columns:1fr;gap:35px}.cards,.service-list{grid-template-columns:1fr}.section{padding:65px 0}.photo-frame img{height:360px}.gallery{grid-template-columns:1fr 1fr}.gallery img{height:190px}.foot{flex-direction:column}.foot-links{flex-wrap:wrap}.page-hero h1{font-size:44px}}
+
+/* Responsive refinements */
+html{overflow-x:hidden}body{overflow-x:hidden}img{height:auto}.wrap{width:min(1160px,calc(100% - 44px))}
+@media (max-width: 900px){
+  .wrap{width:min(100% - 36px,720px)}
+  .nav{height:74px}.brand{font-size:22px}.links{gap:20px}
+  .hero{min-height:560px;background-position:58% center}.hero-copy{max-width:580px}
+  .intro-grid{gap:38px}.photo-frame img{height:400px}
+  .cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .contact-grid{gap:28px}
+}
+@media (max-width: 760px){
+  body{font-size:15px;line-height:1.65}
+  .wrap{width:calc(100% - 36px)}
+  .topline{font-size:10px;letter-spacing:.04em}.topline .wrap{padding:7px 0}
+  header{position:sticky}.nav{height:68px;gap:12px}.brand{font-size:20px;letter-spacing:.055em;line-height:1.1}.brand span{font-size:8px;letter-spacing:.19em;margin-top:3px}
+  .menu{display:grid;place-items:center;width:44px;height:44px;flex:0 0 44px;border:1px solid var(--line);border-radius:3px;color:var(--ink);font-size:23px;cursor:pointer}
+  .links{display:none;position:absolute;top:100%;left:0;right:0;padding:10px 18px 18px;background:var(--paper);box-shadow:0 12px 18px rgba(0,0,0,.08);flex-direction:column;align-items:stretch;gap:0;border:0;border-bottom:1px solid var(--line)}
+  .links.open{display:flex}.links a{padding:13px 8px;border-bottom:1px solid var(--line);font-size:14px}.links a:last-child{border-bottom:0}
+  .hero{min-height:590px;min-height: min(680px, calc(100svh - 90px));background-position:62% center;background-image:linear-gradient(90deg,rgba(22,24,21,.78),rgba(22,24,21,.38)),url('homepage-wedding-ceremony.jpg')}
+  .hero-copy{padding:68px 0 60px;max-width:100%}.eyebrow{font-size:10px;letter-spacing:.16em}.hero h1{font-size:clamp(38px,10vw,54px);line-height:1.08;margin:17px 0}.hero p{font-size:15px;line-height:1.65;max-width:34ch}.btn{min-height:48px;padding:13px 18px;font-size:11px}
+  .section{padding:54px 0}.section-head{margin-bottom:28px}.section h2,.page-intro h1{font-size:clamp(31px,8vw,40px);line-height:1.15}.section-head p{font-size:14px}
+  .intro-grid,.contact-grid{grid-template-columns:minmax(0,1fr);gap:28px}.photo-frame{padding:0 14px 14px 0}.photo-frame img{height:auto;aspect-ratio:4/3;object-fit:cover}.intro-copy p{font-size:14px}
+  .cards,.service-list{grid-template-columns:minmax(0,1fr);gap:14px}.card,.service{padding:23px 21px}.card h3,.service h3{font-size:22px}
+  .page-hero{padding:66px 0;background-position:60% center}.page-hero h1{font-size:clamp(38px,10vw,48px);line-height:1.1}.page-intro{padding:46px 18px 18px}
+  .gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.gallery img{height:auto;aspect-ratio:1/1;object-fit:cover}
+  .contact-box{padding:24px 20px}.contact-detail{overflow-wrap:anywhere}
+  .banner{padding:54px 0}.banner h2{font-size:32px;line-height:1.2}.banner p{font-size:14px}
+  footer{padding:38px 0 20px}.foot{flex-direction:column;gap:22px}.foot-links{gap:10px 20px;flex-wrap:wrap}.copyright{line-height:1.5}
+}
+@media (max-width: 380px){
+  .wrap{width:calc(100% - 28px)}.brand{font-size:18px}.brand span{font-size:7px;letter-spacing:.16em}
+  .hero{min-height:560px}.hero h1{font-size:37px}.gallery{grid-template-columns:1fr}.gallery img{aspect-ratio:4/3}
+}
+
+
+/* Photo visibility refinements: keep complete people and subjects in frame. */
+.photo-frame {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: visible;
+  background: #f6f3ef;
+}
+.photo-frame img {
+  display: block;
+  width: 100%;
+  height: auto !important;
+  max-height: 560px;
+  object-fit: contain !important;
+  object-position: center center !important;
+}
+.gallery {
+  align-items: center;
+}
+.gallery img {
+  display: block;
+  width: 100%;
+  height: auto !important;
+  max-height: 460px;
+  object-fit: contain !important;
+  object-position: center center !important;
+}
+
+/* The supplied ceremony photo is portrait-oriented. Show the whole scene
+   on desktop instead of enlarging it until the couple or bishop is cropped. */
+.hero {
+  background-color: #282923;
+  background-image:
+    linear-gradient(90deg, rgba(28,30,26,.78) 0%, rgba(28,30,26,.58) 48%, rgba(28,30,26,.12) 100%),
+    url('homepage-wedding-ceremony.jpg');
+  background-size: cover, auto 100%;
+  background-position: center, right center;
+  background-repeat: no-repeat;
+}
+.hero .wrap {
+  position: relative;
+  z-index: 1;
+}
+@media (max-width: 900px) {
+  .photo-frame img, .gallery img {
+    height: auto !important;
+    max-height: 460px;
+    object-fit: contain !important;
+  }
+}
+@media (max-width: 760px) {
+  /* Put the complete ceremony photo below the headline on narrow screens. */
+  .hero {
+    min-height: 720px;
+    background-image:
+      linear-gradient(180deg, rgba(28,30,26,.96) 0%, rgba(28,30,26,.88) 43%, rgba(28,30,26,.12) 100%),
+      url('homepage-wedding-ceremony.jpg');
+    background-size: cover, auto 54%;
+    background-position: center, center bottom;
+    background-repeat: no-repeat;
+  }
+  .hero-copy {
+    padding: 48px 0 300px;
+  }
+  .photo-frame img {
+    aspect-ratio: auto !important;
+    height: auto !important;
+    max-height: 520px;
+    object-fit: contain !important;
+  }
+  .gallery img {
+    aspect-ratio: auto !important;
+    height: auto !important;
+    max-height: 420px;
+    object-fit: contain !important;
+  }
+}
+
+
+/* About, Services, Contact banner: About-page photo (Bishop Markus Raphael section).
+   The photo is shown in full (no cropping) on the right, with the
+   banner text on the dark left side. */
+.page-hero {
+  min-height: 300px;
+  display: flex;
+  align-items: center;
+  background-color: #232620;
+  background-image:
+    linear-gradient(90deg, rgba(35,38,32,.92) 0%, rgba(35,38,32,.7) 55%, rgba(35,38,32,.2) 100%),
+    url('https://nagkakasalph.weebly.com/uploads/1/5/2/8/152841500/baa86106-c5b5-4cea-88b0-b96e86b72a39_orig.jpg');
+  background-size: cover, auto 100%;
+  background-position: center, right 8% center;
+  background-repeat: no-repeat;
+}
+.page-hero .wrap { position: relative; z-index: 1; }
+@media (max-width: 760px) {
+  .page-hero {
+    min-height: 260px;
+    padding: 48px 0;
+    background-image:
+      linear-gradient(90deg, rgba(35,38,32,.94) 0%, rgba(35,38,32,.75) 60%, rgba(35,38,32,.35) 100%),
+      url('https://nagkakasalph.weebly.com/uploads/1/5/2/8/152841500/baa86106-c5b5-4cea-88b0-b96e86b72a39_orig.jpg');
+    background-size: cover, auto 100%;
+    background-position: center, right center;
+  }
+}

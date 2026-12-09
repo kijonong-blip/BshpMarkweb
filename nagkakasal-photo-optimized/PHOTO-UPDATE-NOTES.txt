@@ -1,0 +1,27 @@
+NAGKAKASAL PH — photo visibility update
+
+Contents:
+- index.html, about.html, services.html, contact.html
+- assets/style.css and assets/script.js
+- assets/bishop-markus-portrait.webp
+- assets/homepage-wedding-ceremony.jpg
+
+How to use:
+1. Extract this ZIP.
+2. Upload the four HTML files and the complete assets folder to the same website directory.
+3. Keep the assets folder name and its contents unchanged.
+4. Open index.html and check desktop and mobile layouts.
+
+What changed:
+- Updated the homepage portrait filename to match the supplied .webp photo.
+- The bishop portrait and About-page photos now use contain-style sizing so the full source image remains visible.
+- The homepage ceremony image is displayed as a full portrait image on desktop and placed beneath the hero text on small screens.
+
+Note:
+- The About page still references its original remote images, and the Services page still references its original remote logos.
+- CSS can prevent additional cropping, but cannot restore anything already cut off in an original source photo.
+- If the hero text feels too close to the ceremony photo on a particular screen size, the background sizing/position can be fine-tuned.
+
+CORRECTED SHARED PAGE BANNER:
+- About, Services, and Contact now use homepage-wedding-ceremony.jpg, the supplied photo of the couple facing the bishop.
+- The About page gallery photos are unchanged; no gallery image was removed.
